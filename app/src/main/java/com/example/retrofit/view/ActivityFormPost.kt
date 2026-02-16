@@ -44,13 +44,13 @@ class ActivityFormPost : AppCompatActivity() {
         viewModel.createdPost.observe(this) { post ->
             if (post != null) {
                 txtResult.text =
-                    "✅ Post créé avec succès\n\n" +
+                    " Post créé avec succès\n\n" +
                             "ID: ${post.id}\n" +
                             "UserId: ${post.userId}\n" +
                             "Title: ${post.title}\n" +
                             "Body: ${post.body}"
             } else {
-                txtResult.text = "❌ Erreur lors de l'ajout"
+                txtResult.text = "Erreur lors de l'ajout"
             }
         }
     }

@@ -75,8 +75,6 @@ class ActivityPoste : AppCompatActivity() {
             } else {
                 textPost.text = "Veuillez entrer un ID valide."
             }
-
-
         }
 
         btnAjout.setOnClickListener {
